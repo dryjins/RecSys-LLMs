@@ -1,4 +1,4 @@
-# External news RAG: optional HW3 example
+# External news RAG: HW3 worked example
 
 This example compares a fixed-candidate FAR-Trans reranker with no news, the most recent eligible news, and news retrieved by TF-IDF. It is a failure-analysis example, not a verified financial-fact system or a claim of better recommendations. See the [HW3 instructions](../far-trans/instructions/homework3.md) for the assignment.
 

@@ -14,7 +14,7 @@ grading protocol**, and nothing here is investment advice.
 
 See the [HW3 instructions](instructions/homework3.md) for development experiments
 and the release schedule for the official final evaluation set.
-The [external-news RAG worked example](../far-trans-news-rag/README.md) is optional.
+See also the [external-news RAG worked example](../far-trans-news-rag/README.md).
 
 ## Provided LLM baselines
 
