@@ -20,7 +20,7 @@ Start with the HW2 teaching setup: the deterministic 100-user sample with purcha
 - Explain what your ablation tests. If you combine an Encoder and a Ranker, separate their contributions. Show cases where the method fails or changes nothing, and record invalid outputs, repairs, fallbacks, and relevant coverage.
 - Personally verify at least one important result, including a small hand-worked check. Record model version, runnable code, settings, hardware, and runtime scope; report training or preparation time separately from recommendation generation.
 
-External-news RAG is an optional example, not a requirement and not a reason to change your project topic. If using it, verify that retrieved evidence is relevant and available before the cutoff, and disclose any source-quality problems.
+The [external-news RAG worked example](../../far-trans-news-rag/README.md) is optional, not a requirement or a reason to change your project topic. Prepare prompts before inference, audit the retrieved articles against their sources, and report source-quality problems.
 
 ## 3. Final project evaluation
 
